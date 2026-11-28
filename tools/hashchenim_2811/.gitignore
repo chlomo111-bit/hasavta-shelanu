@@ -1,0 +1,9 @@
+frames/
+sframes/
+c2/
+c3/
+clips/
+out.mp4
+sout.mp4
+*.log
+*.wav
