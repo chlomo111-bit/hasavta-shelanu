@@ -1,0 +1,46 @@
+# Banque de sujets — chaîne de valeur (IDÉES À VÉRIFIER par 2 sources avant publication ; ne jamais publier un fait non vérifié)
+Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publié + date) ci-dessous.
+
+## 👵 סבתא מזל — pourquoi du quotidien, traditions, cuisine
+- Pourquoi on brise un verre au mariage (plusieurs explications, les présenter comme telles)
+- Pourquoi la soupe fait du bien quand il fait froid (sans conseil médical : seulement chaleur/ressenti)
+- Pourquoi la pâte à pain gonfle (levure, gaz)
+- Pourquoi on pleure en coupant l'oignon
+- Pourquoi on dit « בשעה טובה » / « מזל טוב »
+- Pourquoi le citron empêche la pomme de noircir
+- Pourquoi les latkes/sufganiyot sont frits à Hanouka (huile)
+- Hanouka : épisodes 4–8 de HANOUKA.md (29.11 → 03.12)
+
+## 🏢 השכנים — secrets des immeubles
+- Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
+- Pourquoi on entend les pas du voisin du dessus (bruit d'impact)
+- Comment un ascenseur ne tombe pas (frein de sécurité)
+- Pourquoi le climatiseur goutte (condensation)
+- Pourquoi certains immeubles n'ont pas d'étage 13
+- Que se passe-t-il si tout l'immeuble tire la chasse en même temps
+- Pourquoi la porte de l'immeuble claque (ferme-porte)
+
+## 🐝 Ruche — nature et abeilles (les 7 faits de FAITS_ruche.md sont déjà faits)
+- Comment les abeilles se parlent (danse) — si pas déjà fait
+- Pourquoi les alvéoles sont hexagonales
+- Que se passe-t-il si les abeilles disparaissent (nuancer, sources)
+- Combien de fleurs pour une cuillère de miel (vérifier chiffres)
+- Comment une abeille trouve sa ruche
+- Pourquoi le miel ne se périme presque jamais
+
+## 🚢 Bateau — mer, bateaux, océan
+- Pourquoi un bateau en acier flotte
+- Que veut dire « nœud »
+- Comment on naviguait avant le GPS
+- À quoi sert le bulbe à l'avant
+- Pourquoi l'eau de mer est salée
+- Que se passe-t-il si un bateau perd son ancre
+- Comment on gouverne un énorme paquebot
+
+## 🎤 Noise — son, voix, musique
+- Pourquoi on déteste sa voix enregistrée
+- Comment une voix peut briser un verre (résonance)
+- Pourquoi une chanson reste dans la tête (earworm)
+- Pourquoi la musique donne des frissons
+- Comment l'oreille distingue deux sons
+- Pourquoi une fausse note « fait mal »
