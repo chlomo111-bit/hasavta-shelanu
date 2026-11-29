@@ -12,13 +12,15 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - Hanouka : épisodes 4–8 de HANOUKA.md (29.11 → 03.12)
 
 ## 🏢 השכנים — secrets des immeubles
-- Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
+- ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
 - Pourquoi on entend les pas du voisin du dessus (bruit d'impact)
 - Comment un ascenseur ne tombe pas (frein de sécurité)
 - Pourquoi le climatiseur goutte (condensation)
 - Pourquoi certains immeubles n'ont pas d'étage 13
 - Que se passe-t-il si tout l'immeuble tire la chasse en même temps
 - Pourquoi la porte de l'immeuble claque (ferme-porte)
+- (idée 29.11) Comment un chauffe-eau solaire (דוד שמש) chauffe l'eau sans électricité (thermosiphon) — très israélien, 2 sources à lire
+- (idée 29.11) Pourquoi les gratte-ciel bougent dans le vent et comment on les stabilise (amortisseur à masse accordée) — 2 sources à lire
 
 ## 🐝 Ruche — nature et abeilles (les 7 faits de FAITS_ruche.md sont déjà faits)
 - Comment les abeilles se parlent (danse) — si pas déjà fait
