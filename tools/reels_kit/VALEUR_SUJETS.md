@@ -50,8 +50,10 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 
 ## 🎤 Noise — son, voix, musique
 - Pourquoi on déteste sa voix enregistrée
-- Comment une voix peut briser un verre (résonance)
+- ✅ FAIT 29.11 — Comment une voix peut briser un verre (résonance)
 - Pourquoi une chanson reste dans la tête (earworm)
 - Pourquoi la musique donne des frissons
 - Comment l'oreille distingue deux sons
 - Pourquoi une fausse note « fait mal »
+- (idée 29.11) Pourquoi la voix devient aiguë avec de l'hélium (vitesse du son plus rapide dans l'hélium, résonance du conduit vocal) — 2 sources à lire, aucun conseil d'inhaler
+- (idée 29.11) Comment les deux oreilles savent d'où vient un son (différence de temps/volume entre les oreilles) — 2 sources à lire
