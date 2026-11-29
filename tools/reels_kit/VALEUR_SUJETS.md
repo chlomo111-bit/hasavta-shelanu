@@ -37,13 +37,16 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - Requin ou arbre : qui est le plus ancien ? (FAITS_ruche #7, 2 sources déjà lues 26.11 ; dire « la lignée »)
 
 ## 🚢 Bateau — mer, bateaux, océan
-- Pourquoi un bateau en acier flotte
+- ✅ Pourquoi un bateau en acier flotte (publié 29.11)
 - Que veut dire « nœud »
 - Comment on naviguait avant le GPS
 - À quoi sert le bulbe à l'avant
 - Pourquoi l'eau de mer est salée
 - Que se passe-t-il si un bateau perd son ancre
 - Comment on gouverne un énorme paquebot
+- (demain 30.11, teaser public) Le trait/marque Plimsoll sur la coque : à quoi sert la ligne de charge (2 sources à lire : Gard + 1 autre)
+- (idée 29.11) Pourquoi un sous-marin monte et descend (ballasts, même principe qu'Archimède) — 2 sources à lire
+- (idée 29.11) Comment un bateau reste debout dans la tempête (stabilité, centre de gravité) — 2 sources à lire
 
 ## 🎤 Noise — son, voix, musique
 - Pourquoi on déteste sa voix enregistrée
