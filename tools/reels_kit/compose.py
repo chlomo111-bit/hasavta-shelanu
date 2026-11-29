@@ -45,7 +45,7 @@ bg.style.transform=`scale(${o.z})`;
 for(const k of ['T','M','B']){const e=document.getElementById(k);const h=o[k]||'';if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}
  const a=o['a'+k];e.style.transform=`scale(${a.s})`;e.style.opacity=a.o}
 document.getElementById('fl').style.opacity=o.fl;window.scrollTo(0,0);document.documentElement.scrollLeft=0;document.body.scrollLeft=0;document.getElementById('vg').style.opacity=o.vg??1;
-return new Promise(r=>bg.complete?r():bg.onload=()=>r())}"""
+return new Promise(r=>bg.complete?r():bg.onload=()=>r()).then(()=>bg.decode?bg.decode().catch(()=>0):0).then(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))}"""
 def ov_at(t, pos):
     best = None
     for o in spec['ov']:
@@ -64,7 +64,7 @@ with sync_playwright() as p:
         t = i / FPS
         sg = [s for s in spec['seg'] if s['t0'] <= t < s['t1']][-1]
         cl = CLIPS[sg['clip']]; cf = spec['clips'][sg['clip']].get('fps', 30)
-        idx = int((t - sg['t0'] + sg.get('off', 0)) * cf * sg.get('speed', 1))
+        idx = int((t - sg['t0'] + sg.get('off', 0)) * cf * sg.get('speed', 1) + 0.5)  # arrondi (08/2026 : int() sautait/doublait des images quand t0 n'est pas multiple de 1/30)
         L = len(cl) - 1
         if L > 0:
             if L < idx <= L * 1.1:
