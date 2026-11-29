@@ -9,7 +9,9 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - Pourquoi on dit « בשעה טובה » / « מזל טוב »
 - Pourquoi le citron empêche la pomme de noircir
 - Pourquoi les latkes/sufganiyot sont frits à Hanouka (huile)
-- Hanouka : épisodes 4–8 de HANOUKA.md (29.11 → 03.12)
+- Hanouka : épisodes 4–8 de HANOUKA.md (29.11 → 03.12) — ✅ FAIT 29.11 ép.4 « למה קוראים להם מכבים ? »
+- (idée 29.11) Pourquoi la hanoukia a 9 branches alors que la menorah du Temple en avait 7 (à vérifier, 2 sources)
+- (idée 29.11) Pourquoi les pommes de terre râpées noircissent pour les latkes (oxydation) et comment l'éviter (cuisine, 2 sources)
 
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
