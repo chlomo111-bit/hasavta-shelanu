@@ -24,11 +24,15 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 
 ## 🐝 Ruche — nature et abeilles (les 7 faits de FAITS_ruche.md sont déjà faits)
 - Comment les abeilles se parlent (danse) — si pas déjà fait
-- Pourquoi les alvéoles sont hexagonales
+- ✅ Pourquoi les alvéoles sont hexagonales (publié 29.11)
 - Que se passe-t-il si les abeilles disparaissent (nuancer, sources)
 - Combien de fleurs pour une cuillère de miel (vérifier chiffres)
 - Comment une abeille trouve sa ruche
 - Pourquoi le miel ne se périme presque jamais
+- Comment une abeille sait que la fleur est « pleine » (nectar déjà pris) — à vérifier
+- Pourquoi les oiseaux migrateurs volent en V — à vérifier (2 sources)
+- Pourquoi les nuées d'étourneaux dansent en groupe sans se percuter — à vérifier
+- Requin ou arbre : qui est le plus ancien ? (FAITS_ruche #7, 2 sources déjà lues 26.11 ; dire « la lignée »)
 
 ## 🚢 Bateau — mer, bateaux, océan
 - Pourquoi un bateau en acier flotte
