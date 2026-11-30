@@ -50,9 +50,11 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - Pourquoi l'eau de mer est salée
 - Que se passe-t-il si un bateau perd son ancre
 - Comment on gouverne un énorme paquebot
-- (demain 30.11, teaser public) Le trait/marque Plimsoll sur la coque : à quoi sert la ligne de charge (2 sources à lire : Gard + 1 autre)
+- ✅ FAIT 30.11 — La marque/ligne Plimsoll sur la coque (ligne de charge)
+- (idée 30.11) Pourquoi un bateau qui sort d'un fleuve vers la mer remonte-t-il (densité) : suite possible — 2 sources à lire
+- (idée 30.11) Que veulent dire les feux rouge/vert d'un bateau la nuit (bâbord/tribord) — 2 sources à lire
 - (idée 29.11) Pourquoi un sous-marin monte et descend (ballasts, même principe qu'Archimède) — 2 sources à lire
-- (idée 29.11) Comment un bateau reste debout dans la tempête (stabilité, centre de gravité) — 2 sources à lire
+- (teaser public 30.11 → demain 01.12) Comment un bateau reste debout dans la tempête (stabilité, centre de gravité) — 2 sources à lire
 
 ## 🎤 Noise — son, voix, musique
 - Pourquoi on déteste sa voix enregistrée
