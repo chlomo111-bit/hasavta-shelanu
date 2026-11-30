@@ -16,13 +16,15 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
 - Pourquoi on entend les pas du voisin du dessus (bruit d'impact)
-- Comment un ascenseur ne tombe pas (frein de sécurité)
+- ✅ FAIT 30.11 — Comment un ascenseur ne tombe pas (câbles multiples, freins de sécurité, frein moteur fermé par défaut)
 - Pourquoi le climatiseur goutte (condensation)
 - Pourquoi certains immeubles n'ont pas d'étage 13
 - Que se passe-t-il si tout l'immeuble tire la chasse en même temps
 - Pourquoi la porte de l'immeuble claque (ferme-porte)
 - (idée 29.11) Comment un chauffe-eau solaire (דוד שמש) chauffe l'eau sans électricité (thermosiphon) — très israélien, 2 sources à lire
 - (idée 29.11) Pourquoi les gratte-ciel bougent dans le vent et comment on les stabilise (amortisseur à masse accordée) — 2 sources à lire
+- (idée 30.11) Pourquoi les lumières d'escalier s'éteignent toutes seules (minuterie / détecteur) et pourquoi le bouton lumineux s'allume — 2 sources à lire
+- (idée 30.11) Pourquoi les immeubles ont un sas / porte coupe-feu dans l'escalier (fumée, tirage) — 2 sources à lire
 
 ## 🐝 Ruche — nature et abeilles (les 7 faits de FAITS_ruche.md sont déjà faits)
 - Comment les abeilles se parlent (danse) — si pas déjà fait
