@@ -64,4 +64,7 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - Comment l'oreille distingue deux sons
 - Pourquoi une fausse note « fait mal »
 - (idée 29.11) Pourquoi la voix devient aiguë avec de l'hélium (vitesse du son plus rapide dans l'hélium, résonance du conduit vocal) — 2 sources à lire, aucun conseil d'inhaler
+- ✅ FAIT 30.11 — Le record de cri (122,4 dB, un seul mot)
+- (idée 30.11) Pourquoi la voix change à la puberté / pourquoi on a la voix qui craque (larynx) — 2 sources à lire
+- (idée 30.11) Pourquoi le silence total fait entendre des bruits (chambre anéchoïque) — 2 sources à lire
 - (idée 29.11) Comment les deux oreilles savent d'où vient un son (différence de temps/volume entre les oreilles) — 2 sources à lire
