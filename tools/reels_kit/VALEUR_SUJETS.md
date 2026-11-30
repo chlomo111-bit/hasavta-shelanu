@@ -12,6 +12,8 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - Hanouka : épisodes 4–8 de HANOUKA.md (29.11 → 03.12) — ✅ FAIT 29.11 ép.4 « למה קוראים להם מכבים ? »
 - (idée 29.11) Pourquoi la hanoukia a 9 branches alors que la menorah du Temple en avait 7 (à vérifier, 2 sources)
 - (idée 29.11) Pourquoi les pommes de terre râpées noircissent pour les latkes (oxydation) et comment l'éviter (cuisine, 2 sources)
+- (idée 30.11) Pourquoi on mange des fromages/produits laitiers à Hanouka (tradition de Judith, à vérifier 2 sources)
+- (idée 30.11) Pourquoi le sevivon a quatre lettres (nun, gimel, hé, shin/pé) et ce qu'elles signifient (2 sources)
 
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
