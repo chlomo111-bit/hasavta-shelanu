@@ -38,13 +38,15 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - Que se passe-t-il si les abeilles disparaissent (nuancer, sources)
 - Combien de fleurs pour une cuillère de miel (vérifier chiffres)
 - Comment une abeille trouve sa ruche
-- Pourquoi le miel ne se périme presque jamais
+- ✅ Pourquoi le miel ne se périme presque jamais (publié 01.12)
 - Comment une abeille sait que la fleur est « pleine » (nectar déjà pris) — à vérifier
 - Pourquoi les oiseaux migrateurs volent en V — à vérifier (2 sources)
 - Pourquoi les nuées d'étourneaux dansent en groupe sans se percuter — à vérifier
 - ✅ Requin ou arbre : qui est le plus ancien ? (publié 30.11)
 - (idée 30.11) Pourquoi une abeille meurt après avoir piqué — à vérifier (2 sources ; nuancer : vaut pour la piqûre sur la peau des mammifères)
-- (idée 30.11) Pourquoi les fourmis marchent en file indienne (pistes de phéromones) — 2 sources à lire
+- (idée 30.11) Pourquoi les fourmis marchent en file indienne (pistes de phéromones) — 2 sources à lire ← TEASER PUBLIC pour demain 02.12
+- (idée 01.12) Pourquoi le miel cristallise dans le pot (glucose/fructose, normal et non gâté ; chauffer doucement) — 2 sources à lire
+- (idée 01.12) Pourquoi les abeilles font leur ruche à 35 °C en hiver (grappe qui frissonne) — à vérifier, 2 sources
 
 ## 🚢 Bateau — mer, bateaux, océan
 - ✅ Pourquoi un bateau en acier flotte (publié 29.11)
