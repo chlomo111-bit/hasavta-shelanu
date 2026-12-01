@@ -14,6 +14,8 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 29.11) Pourquoi les pommes de terre râpées noircissent pour les latkes (oxydation) et comment l'éviter (cuisine, 2 sources)
 - (idée 30.11) Pourquoi on mange des fromages/produits laitiers à Hanouka (tradition de Judith, à vérifier 2 sources)
 - (idée 30.11) Pourquoi le sevivon a quatre lettres (nun, gimel, hé, shin/pé) et ce qu'elles signifient (2 sources)
+- (idée 01.12) Pourquoi on trempe le pain/la hala dans le sel ou on fait le « המוציא » — origine de la tradition du shabbat (2 sources à lire)
+- (idée 01.12) Pourquoi la soupe de poulet « soigne » le rhume (ce que dit la recherche, sans conseil médical) — 2 sources à lire
 
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
