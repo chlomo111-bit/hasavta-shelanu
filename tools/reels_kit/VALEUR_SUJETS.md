@@ -60,7 +60,10 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 30.11) Pourquoi un bateau qui sort d'un fleuve vers la mer remonte-t-il (densité) : suite possible — 2 sources à lire
 - (idée 30.11) Que veulent dire les feux rouge/vert d'un bateau la nuit (bâbord/tribord) — 2 sources à lire
 - (idée 29.11) Pourquoi un sous-marin monte et descend (ballasts, même principe qu'Archimède) — 2 sources à lire
-- (teaser public 30.11 → demain 01.12) Comment un bateau reste debout dans la tempête (stabilité, centre de gravité) — 2 sources à lire
+- ✅ FAIT 01.12 — Comment un bateau reste debout dans la tempête (stabilité, centre de gravité bas)
+- (teaser public 01.12 → demain 02.12) Pourquoi un bateau a un feu rouge et un feu vert (feux de navigation, bâbord/tribord) — 2 sources à lire
+- (idée 01.12) Pourquoi un bateau ne s'arrête pas tout de suite (inertie, distance de freinage d'un grand navire) — 2 sources à lire (TAMU « un mile ou plus » = 1 source seulement)
+- (idée 01.12) Pourquoi on ne boit pas l'eau de mer (sel, déshydratation) — 2 sources à lire, aucun conseil médical
 
 ## 🎤 Noise — son, voix, musique
 - Pourquoi on déteste sa voix enregistrée
