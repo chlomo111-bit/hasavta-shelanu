@@ -24,3 +24,12 @@ SOURCES (2 pages lues en entier le 01.12) :
 2. Hardesty & Auerbach, « Why do buildings skip the thirteenth floor? », Significance 21(2), 2024, https://academic.oup.com/jrssig/article/21/2/16/7641894 — « the thirteenth floor is not really skipped. It is only relabelled » ; « of the approximately 620 condominium buildings in New York City with more than 13 storeys, only 13.5% have a unit with a thirteenth-floor address ».
 Réserves : chiffre limité aux copropriétés de New York (dit dans la voix) ; le chiffre Otis « 85 % » (2002) NON utilisé (Otis ne peut pas le confirmer, selon HISTORY) ; aucune explication unique de l'origine de la superstition donnée comme certaine ; aucune date d'invention.
 VOIX : Juniper aMSt68OGf4xUZAnLpTU8 eleven_v4, 1 prise (28,8 s → coupe de silences + atempo 1,55 = 17,8 s) + 1 scribe.
+
+## #4 (02.12) — למה האור בחדר המדרגות נכבה לבד ? (secret de l'immeuble : minuterie d'escalier)
+FAIT : un appui sur un bouton allume la lumière de la cage d'escalier ; elle s'éteint seule après un délai réglé. SURPRISE : la raison est surtout la facture : l'électricité des parties communes est partagée par tous les habitants, et chacun a peu de raison d'éteindre.
+SOURCES (pages lues le 02.12) :
+1. Wikipedia « Staircase timer » https://en.wikipedia.org/wiki/Staircase_timer — « One press turns the lights on, and they turn off by themselves after a set delay » ; dans les immeubles partagés le propriétaire paie en général l'éclairage commun, « Individual tenants turn lights on, but have little reason to turn them off » ; délai « adequate to climb the stairs ».
+2. Finder « Electronic staircase timers » https://www.findernet.com/en/worldwide/news/electronic-staircase-timers-light-when-you-need-it/ — minuteries pour couloirs et escaliers d'immeubles collectifs ; un appui allume, extinction automatique après une durée préréglée, « optimal energy usage ».
+3. Selectra « minuterie cage escalier : qui paie » https://selectra.info/energie/actualites/marche/minuterie-cage-escalier-qui-paie-qui-regle — l'immeuble a son propre contrat d'électricité (syndic), facture répartie entre tous les copropriétaires/locataires via les charges.
+Réserves : « החשבון » = raison principale citée (Wikipedia : coût), pas la seule ; la voix dit « בבניינים משותפים רבים » (pas « tous ») ; aucun chiffre, aucune durée, bouton lumineux NON affirmé (non vérifié). Teaser « מחר : למה המים החמים לא מגיעים מיד ? » : à vérifier par 2 sources AVANT publication demain.
+VOIX : Juniper aMSt68OGf4xUZAnLpTU8 eleven_v4, 1 prise (24,7 s → atempo 1,5 = 16,5 s) + 1 scribe.
