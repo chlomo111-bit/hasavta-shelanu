@@ -16,3 +16,11 @@ Fait (reformulé) : Yehouda évitait l'affrontement frontal avec l'armée régul
 - Source 4 : Jewish Encyclopedia 1906, « Judas Maccabeus » — chiffres divergents (3 000 vs 6 000), bilan « perhaps 900 » signalé incertain. https://jewishencyclopedia.com/articles/9034-judas-maccabeus
 - Ne PAS dire : aucun chiffre d'armée, aucune date précise, pas de « guérilla » comme certitude pour Emmaüs.
 - Texte de voix prêt (non généré) : voir JOURNAL 30.11.
+
+## 02.12.2026 — Hanouka ép. 7 « עוד 2 ימים » : למה מדליקים שמן בחנוכה ? (FAITS VÉRIFIÉS, reel NON publié le 02.12 : voix introuvable, voir JOURNAL)
+Fait (reformulé) : l'histoire du flacon d'huile unique qui a duré huit jours vient du Talmud (Shabbat 21b), « selon la tradition » ; surprise : 1 Maccabées (et l'Apocryphe) décrit une fête de huit jours de joie et de remerciement SANS aucun miracle d'huile ; 2 Maccabées et Josèphe non plus. À présenter comme tradition, jamais comme fait historique.
+- Source 1 : MyJewishLearning, « Why Is Hanukkah Eight Days? » — miracle tiré de B. Talmud Shabbat 21b ; 1 Maccabées « simply refers to Hanukkah as a holiday of thanksgiving and joy » ; autres explications des 8 jours (purification, récolte d'olives, Souccot tardif). https://www.myjewishlearning.com/article/why-is-hanukkah-eight-days/
+- Source 2 : Times of Israel (blog), « What was the real miracle of Hanukkah? » — 1 Macc., 2 Macc. et Josèphe ne mentionnent ni la fiole ni la ménorah ; Talmud Shabbat 21b = première mention (« only one flask of oil »). https://blogs.timesofisrael.com/what-was-the-real-miracle-of-hanukkah-an-examination-of-the-historical-sources/
+- Ne PAS dire : « sept siècles » (une seule source, blog), aucune date précise, aucune citation attribuée.
+- Texte de voix prêt (NON généré) : « למה מדליקים שמן בחנוכה? לפני יותר מאלפיים שנה מלך זר אסר את המסורת, והמכבים חזרו לבית המקדש. לפי המסורת, מצאו שם פך שמן אחד קטן, שהספיק ליום, והדליק שמונה ימים. והפתעה: ספר המכבים לא מזכיר שמן בכלל! הסיפור על הפך מופיע בתלמוד. ומי אצלכם מדליק ראשון? שלחו לסבתא שלכם. עוד יומיים לחנוכה! »
+- Test voix 02.12 : creative_generate_speech (estimate_only) avec YJOuplmxlZRZei0YyoPu → « voice_id does not resolve » ; liste hébreu féminine = Danit s0T0DT6EAPeX57MQpn3I, Dalit MEuFCMd6dNJqQaLoEa8r, Ronit MaM4vxmqWxP0xmLoyjXl (toutes « young »). Aucune ligne « VOIX FIXE » : en attente du choix de Shlomo.

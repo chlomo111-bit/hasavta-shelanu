@@ -16,6 +16,8 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 30.11) Pourquoi le sevivon a quatre lettres (nun, gimel, hé, shin/pé) et ce qu'elles signifient (2 sources)
 - (idée 01.12) Pourquoi on trempe le pain/la hala dans le sel ou on fait le « המוציא » — origine de la tradition du shabbat (2 sources à lire)
 - (idée 01.12) Pourquoi la soupe de poulet « soigne » le rhume (ce que dit la recherche, sans conseil médical) — 2 sources à lire
+- (idée 02.12) Pourquoi le lait/la pâte « montent » quand on les fait chauffer (ébullition, mousse, ce qu'on voit sur la plaque) — 2 sources à lire
+- (idée 02.12) Pourquoi on met du sel dans l'eau des pâtes (point d'ébullition vs goût : la vraie raison) — 2 sources à lire
 
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
