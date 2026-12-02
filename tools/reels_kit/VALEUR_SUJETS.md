@@ -88,4 +88,7 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - ✅ FAIT 01.12 — Pourquoi une chanson reste dans la tête (earworm : écoute récente + tête non occupée)
 - (idée 29.11) Comment les deux oreilles savent d'où vient un son (différence de temps/volume entre les oreilles) — 2 sources à lire
 - (idée 01.12) Pourquoi on chante mieux sous la douche (réverbération des surfaces dures, résonance) — 2 sources à lire (lié à « שלחו למי שמזייף במקלחת »)
+- ✅ FAIT 02.12 — Pourquoi la voix craque (deux groupes de muscles du larynx, puberté)
+- (idée 02.12) Pourquoi on bâille quand quelqu'un bâille / pourquoi les bébés reconnaissent la voix de leur mère — 2 sources à lire
+- (idée 02.12) Pourquoi un écho répond dans une grande salle ou une montagne (réflexion du son, délai) — 2 sources à lire
 - (idée 01.12) Pourquoi on « entend la mer » dans un coquillage (bruit ambiant résonant dans la cavité) — 2 sources à lire
