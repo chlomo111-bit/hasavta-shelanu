@@ -81,6 +81,10 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (teaser public 02.12 → demain 03.12) Pourquoi on ne peut pas arrêter un énorme bateau tout de suite (inertie, distance d'arrêt) — 2 sources à lire
 - (idée 02.12) Pourquoi bâbord et tribord ont de drôles de noms (steorbord = côté du gouvernail ; origine de « port ») — 2 sources à lire
 - (idée 02.12) Pourquoi un bateau laisse une traînée blanche derrière lui (sillage, vagues de proue) — 2 sources à lire
+- ✅ FAIT 03.12 — Pourquoi on ne peut pas arrêter un énorme bateau tout de suite (inertie, 15 longueurs)
+- (teaser public 03.12 → dim 06.12) Pourquoi un bateau laisse un sillage blanc derrière lui — 2 sources à lire
+- (idée 03.12) Pourquoi un énorme bateau ne peut pas tourner vite (rayon de giration, gouvernail) — 2 sources à lire
+- (idée 03.12) Pourquoi la corne de brume d'un bateau a des signaux différents (1, 2, 3 coups) — 2 sources à lire
 
 ## 🎤 Noise — son, voix, musique
 - Pourquoi on déteste sa voix enregistrée
