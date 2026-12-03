@@ -20,6 +20,8 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 02.12) Pourquoi on met du sel dans l'eau des pâtes (point d'ébullition vs goût : la vraie raison) — 2 sources à lire
 
 - (idée d'abonnés 02.12, PRIORITAIRE — Ohad, Maya) Pourquoi le vendredi on mange couscous/mafroum/poisson : traditions du repas de shabbat (à vérifier, 2 sources ; sujet מזל)
+- למה סבתא תמיד אומרת « אל תשב על הרצפה הקרה » ? (פתגם מול מה שידוע באמת — 2 מקורות לפני פרסום)
+- למה בצק שמרים מתפיח ומתפח בחום ? (מה השמרים עושים — מוכר מהמטבח, 2 מקורות)
 
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
