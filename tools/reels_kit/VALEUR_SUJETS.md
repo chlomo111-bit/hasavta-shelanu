@@ -99,9 +99,11 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 30.11) Pourquoi le silence total fait entendre des bruits (chambre anéchoïque) — 2 sources à lire
 - ✅ FAIT 01.12 — Pourquoi une chanson reste dans la tête (earworm : écoute récente + tête non occupée)
 - (idée 29.11) Comment les deux oreilles savent d'où vient un son (différence de temps/volume entre les oreilles) — 2 sources à lire
-- (idée 01.12) Pourquoi on chante mieux sous la douche (réverbération des surfaces dures, résonance) — 2 sources à lire (lié à « שלחו למי שמזייף במקלחת »)
+- ✅ FAIT 03.12 — Pourquoi on chante mieux sous la douche (surfaces dures renvoient le son : réverbération, voix plus riche)
 - ✅ FAIT 02.12 — Pourquoi la voix craque (deux groupes de muscles du larynx, puberté)
 - (idée 02.12) Pourquoi on bâille quand quelqu'un bâille / pourquoi les bébés reconnaissent la voix de leur mère — 2 sources à lire
 - (idée 02.12) Pourquoi un écho répond dans une grande salle ou une montagne (réflexion du son, délai) — 2 sources à lire
-- (idée 01.12) Pourquoi on « entend la mer » dans un coquillage (bruit ambiant résonant dans la cavité) — 2 sources à lire
+- (idée 01.12) Pourquoi on « entend la mer » dans un coquillage (bruit ambiant résonant dans la cavité) — 2 sources à lire — ANNONCÉ dans le reel du 03.12 : à publier dim 06.12 (lire 2 sources avant)
+- (idée 03.12) Pourquoi les oreilles se bouchent au décollage/à l'atterrissage d'un avion (pression, trompe d'Eustache) — sujet vécu, 2 sources à lire, aucun conseil médical
+- (idée 03.12) Pourquoi une berceuse calme un bébé / pourquoi la musique calme (rythme, voix de la mère) — 2 sources à lire, aucun conseil médical
 - (idée abonné 02.12, סבתא מזל — prioritaire, prénom inconnu) בלינצ'קי : pourquoi les crêpes (blintzes) ? tradition/cuisine de grand-mère — 2 sources à lire
