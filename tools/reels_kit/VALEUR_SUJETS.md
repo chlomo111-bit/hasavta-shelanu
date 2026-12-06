@@ -56,16 +56,19 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - ✅ Pourquoi le miel ne se périme presque jamais (publié 01.12)
 - Comment une abeille sait que la fleur est « pleine » (nectar déjà pris) — à vérifier
 - ✅ Pourquoi les oiseaux migrateurs volent en V (publié 03.12)
-- Pourquoi les nuées d'étourneaux dansent en groupe sans se percuter — 2 sources à lire ← TEASER PUBLIC pour dimanche 06.12
+- ✅ Pourquoi les nuées d'étourneaux ne se percutent pas (publié 06.12)
 - ✅ Requin ou arbre : qui est le plus ancien ? (publié 30.11)
 - (idée 30.11) Pourquoi une abeille meurt après avoir piqué — à vérifier (2 sources ; nuancer : vaut pour la piqûre sur la peau des mammifères)
 - ✅ Pourquoi les fourmis marchent en file indienne (publié 02.12)
 - (idée 01.12) Pourquoi le miel cristallise dans le pot (glucose/fructose, normal et non gâté ; chauffer doucement) — 2 sources à lire
 - (idée 02.12) Pourquoi les lucioles brillent (bioluminescence) — 2 sources à lire
 - (idée 02.12) Pourquoi les abeilles voient des couleurs que nous ne voyons pas (ultraviolet, fleurs) — 2 sources à lire
-- (idée 03.12) Pourquoi les oiseaux ne sont pas électrocutés sur un fil électrique — 2 sources à lire (sujet vécu : on les voit tous les jours)
+- Pourquoi les oiseaux ne sont pas électrocutés sur un fil électrique — 2 sources à lire (sujet vécu) ← TEASER PUBLIC pour lundi 07.12
 - (idée 03.12) Pourquoi les oiseaux ne tombent pas de la branche quand ils dorment (tendons des pattes qui se verrouillent) — 2 sources à lire
 - (idée 01.12) Pourquoi les abeilles font leur ruche à 35 °C en hiver (grappe qui frissonne) — à vérifier, 2 sources
+
+- (idée 06.12) Pourquoi les abeilles dansent-elles dans le noir de la ruche / comment les autres « lisent » la danse — 2 sources à lire, nuancer
+- (idée 06.12) Pourquoi on voit des « V » de vapeur/ondes derrière un canard sur l'eau ? (hors territoire) → à la place : pourquoi les oies se relaient en tête — déjà évoqué ; choisir : pourquoi les chauves-souris dorment la tête en bas — 2 sources à lire
 
 ## 🚢 Bateau — mer, bateaux, océan
 - ✅ Pourquoi un bateau en acier flotte (publié 29.11)
