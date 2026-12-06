@@ -114,7 +114,10 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - ✅ FAIT 02.12 — Pourquoi la voix craque (deux groupes de muscles du larynx, puberté)
 - (idée 02.12) Pourquoi on bâille quand quelqu'un bâille / pourquoi les bébés reconnaissent la voix de leur mère — 2 sources à lire
 - (idée 02.12) Pourquoi un écho répond dans une grande salle ou une montagne (réflexion du son, délai) — 2 sources à lire
-- (idée 01.12) Pourquoi on « entend la mer » dans un coquillage (bruit ambiant résonant dans la cavité) — 2 sources à lire — ANNONCÉ dans le reel du 03.12 : à publier dim 06.12 (lire 2 sources avant)
+- ✅ FAIT 06.12 — Pourquoi on « entend la mer » dans un coquillage (bruit ambiant amplifié ; tasse vide ; rien en pièce silencieuse) ; ANCIEN : (idée 01.12) Pourquoi on « entend la mer » dans un coquillage (bruit ambiant résonant dans la cavité) — 2 sources à lire — ANNONCÉ dans le reel du 03.12 : à publier dim 06.12 (lire 2 sources avant)
 - (idée 03.12) Pourquoi les oreilles se bouchent au décollage/à l'atterrissage d'un avion (pression, trompe d'Eustache) — sujet vécu, 2 sources à lire, aucun conseil médical
 - (idée 03.12) Pourquoi une berceuse calme un bébé / pourquoi la musique calme (rythme, voix de la mère) — 2 sources à lire, aucun conseil médical
 - (idée abonné 02.12, סבתא מזל — prioritaire, prénom inconnu) בלינצ'קי : pourquoi les crêpes (blintzes) ? tradition/cuisine de grand-mère — 2 sources à lire
+- ANNONCÉ 06.12 → lun 07.12 : Pourquoi les oreilles se bouchent en avion (pression, trompe d'Eustache) — 2 sources à lire AVANT publication, aucun conseil médical ; sinon autre sujet et le dire
+- (idée 06.12) Pourquoi on ne reconnaît pas sa propre voix au répondeur / pourquoi on parle plus fort avec des écouteurs sur les oreilles (effet Lombard) — sujet vécu, 2 sources à lire
+- (idée 06.12) Pourquoi un son semble plus proche la nuit / pourquoi on entend mieux de loin sur l'eau (vitesse du son, température, réflexion) — 2 sources à lire
