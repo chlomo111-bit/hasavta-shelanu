@@ -31,7 +31,7 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - ✅ FAIT 01.12 — Pourquoi certains immeubles n'ont pas d'étage 13
 - Que se passe-t-il si tout l'immeuble tire la chasse en même temps
 - Pourquoi la porte de l'immeuble claque (ferme-porte)
-- (idée 29.11) Comment un chauffe-eau solaire (דוד שמש) chauffe l'eau sans électricité (thermosiphon) — très israélien, 2 sources à lire
+- ✅ FAIT 06.12 — Comment un chauffe-eau solaire (דוד שמש) chauffe l'eau et la fait circuler sans pompe (thermosiphon) + loi israélienne pour les bâtiments neufs
 - (idée 29.11) Pourquoi les gratte-ciel bougent dans le vent et comment on les stabilise (amortisseur à masse accordée) — 2 sources à lire
 - ✅ FAIT 02.12 — Pourquoi la lumière de la cage d'escalier s'éteint seule (minuterie ; raison = facture partagée)
 - ✅ FAIT 03.12 — Pourquoi l'eau chaude met du temps à arriver au robinet (tuyau refroidi + boucle de recirculation)
@@ -41,6 +41,8 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 02.12) Pourquoi les boîtes aux lettres sont toutes à l'entrée de l'immeuble (distribution du courrier) — 2 sources à lire
 - (idée 03.12) Pourquoi les tuyaux de l'immeuble « cognent » quand on ferme vite un robinet (coup de bélier) — 2 sources à lire
 - (idée 03.12) Pourquoi l'eau du robinet du dernier étage coule plus faiblement le soir/été (pression, consommation de pointe) — 2 sources à lire, nuancer
+- (idée 06.12) Pourquoi les toits d'immeubles en Israël sont plats et pleins d'objets (citernes, capteurs, antennes, climatiseurs) — 2 sources à lire
+- (idée 06.12) Comment la porte d'entrée s'ouvre quand on appuie sur l'interphone (gâche électrique, le « זמזום » de la porte) — 2 sources à lire
 
 ## 🐝 Ruche — nature et abeilles (les 7 faits de FAITS_ruche.md sont déjà faits)
 - Comment les abeilles se parlent (danse) — si pas déjà fait
