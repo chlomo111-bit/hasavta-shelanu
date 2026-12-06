@@ -68,7 +68,7 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 01.12) Pourquoi les abeilles font leur ruche à 35 °C en hiver (grappe qui frissonne) — à vérifier, 2 sources
 
 - (idée 06.12) Pourquoi les abeilles dansent-elles dans le noir de la ruche / comment les autres « lisent » la danse — 2 sources à lire, nuancer
-- (idée 06.12) Pourquoi on voit des « V » de vapeur/ondes derrière un canard sur l'eau ? (hors territoire) → à la place : pourquoi les oies se relaient en tête — déjà évoqué ; choisir : pourquoi les chauves-souris dorment la tête en bas — 2 sources à lire
+- (idée 06.12) Pourquoi les chauves-souris dorment la tête en bas — 2 sources à lire
 
 ## 🚢 Bateau — mer, bateaux, océan
 - ✅ Pourquoi un bateau en acier flotte (publié 29.11)
