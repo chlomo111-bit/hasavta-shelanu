@@ -102,9 +102,9 @@ const CAM=[
 [13.0, 0,RY+7,17, 0,RY+3.6,0],
 [14.4, 5.5,RY+7.5,16.5, 1,RY+4,0],
 [PH.D, 8.3,RY+7.2,20.3, -1,RY+4,0]];
-window.F=function(o){const tg=o.tg,am=o.amp||0;
+window.F=function(o){const tg=o.tg,am=o.amp||0;const FD=1-E((tg-(PH.D-1.3))/1.2);
  // chaleur du capteur
- const heat=E((tg-PH.sun)/(PH.hot-PH.sun+.6));
+ const heat=E((tg-PH.sun)/(PH.hot-PH.sun+.6))*FD;
  const hc=new THREE.Color(0x1d3b78).lerp(new THREE.Color(0xff7a1a),heat);panelMat.color.copy(hc);panelMat.emissive.copy(new THREE.Color(0x000000).lerp(new THREE.Color(0xff4a00),heat));panelMat.emissiveIntensity=.55*heat;
  // soleil + rayons
  SUN.scale.setScalar(1+.05*Math.sin(tg*4));
@@ -112,7 +112,7 @@ window.F=function(o){const tg=o.tg,am=o.amp||0;
  // photons : du soleil vers le capteur
  beams.forEach((b,i)=>{const on=tg>=PH.sun-.4&&tg<PH.hot+1.5;b.visible=on;if(on){const k=((tg*.7+i/7)%1);const tx=-2.2+(i%3-1)*1.2,ty=GY+.5;b.position.set(lerp(SUN.position.x,tx,k),lerp(SUN.position.y,ty,k),lerp(SUN.position.z,0.8,k))}});
  // eau chaude : monte du capteur vers le réservoir
- const hotOn=tg>=PH.hot-.2;const frH=Math.min(1,(tg-PH.hot)/ (PH.cold-PH.hot-.3));
+ const hotOn=tg>=PH.hot-.2;const frH=Math.min(1,(tg-PH.hot)/ (PH.cold-PH.hot-.3))*FD;
  HOTP.segs.forEach(sg=>{const T=(sg.s<frH)?1:0;sg.m.color.copy(cold).lerp(hot,T);sg.m.emissive.copy(new THREE.Color(0x1060c0)).lerp(new THREE.Color(0xff3a00),T);sg.m.emissiveIntensity=.35+.3*T});
  hb.forEach((p,i)=>{p.visible=hotOn;if(hotOn){const u=((tg*.30+i/9)%1);// capteur (0..) puis tuyau
    if(u<.55){const k=u/.55;p.position.set(lerp(cb[0],ct[0],k),lerp(cb[1],ct[1],k)+.4,.3)}else{const q=posOn(HOTP,(u-.55)/.45);p.position.set(q[0],q[1],PZ)}}});
@@ -121,9 +121,9 @@ window.F=function(o){const tg=o.tg,am=o.amp||0;
  COLDP.segs.forEach(sg=>{const T=(coldOn&&sg.s<frC)?0:0.0;sg.m.color.copy(cold);sg.m.emissiveIntensity=.35+(coldOn&&sg.s<frC?.3:0)});
  cbl.forEach((p,i)=>{p.visible=coldOn;if(coldOn){const q=posOn(COLDP,((tg*.28+i/7)%1));p.position.set(q[0],q[1],PZ)}});
  // réservoir : se réchauffe
- tankIn.material.color.copy(cold).lerp(hot,E((tg-PH.hot-1)/3)*.85);tankIn.material.emissive.copy(new THREE.Color(0x1060c0)).lerp(new THREE.Color(0xff3a00),E((tg-PH.hot-1)/3)*.85);
+ tankIn.material.color.copy(cold).lerp(hot,E((tg-PH.hot-1)/3)*.85*FD);tankIn.material.emissive.copy(new THREE.Color(0x1060c0)).lerp(new THREE.Color(0xff3a00),E((tg-PH.hot-1)/3)*.85*FD);
  // skyline
- SK.forEach(s=>{const k=E((tg-s.t0)/.4);const ov=1+.18*Math.sin(Math.min(1,(tg-s.t0)/.5)*Math.PI);s.g.scale.setScalar(Math.max(.001,k*ov))});
+ SK.forEach(s=>{const k=E((tg-s.t0)/.4)*FD;const ov=1+.18*Math.sin(Math.min(1,(tg-s.t0)/.5)*Math.PI);s.g.scale.setScalar(Math.max(.001,k*ov))});
  NARR.y0=RY+.5;animChar(NARR,tg,Math.min(1,am*1.1),'talk');
  if(tg>PH.end&&tg<PH.D){const k=E((tg-PH.end)/.3);NARR.aR.rotation.z=-(.12+1.2*k);NARR.aR.rotation.x=-.2-.5*k}
  const c=KEY(tg,CAM);camera.position.set(c[0],c[1],c[2]);camera.lookAt(c[3],c[4],c[5]);R.render(scene,camera)};
