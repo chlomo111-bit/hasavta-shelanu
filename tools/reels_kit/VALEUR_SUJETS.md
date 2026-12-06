@@ -23,6 +23,9 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - למה סבתא תמיד אומרת « אל תשב על הרצפה הקרה » ? (פתגם מול מה שידוע באמת — 2 מקורות לפני פרסום)
 - למה בצק שמרים מתפיח ומתפח בחום ? (מה השמרים עושים — מוכר מהמטבח, 2 מקורות)
 
+- (idée 06.12) Pourquoi on allume les bougies de Hanouka de gauche à droite mais la nouvelle bougie se met à droite (ordre d'ajout et d'allumage) — 2 sources à lire
+- (idée 06.12) Pourquoi le sevivon a une lettre différente en Israël (פ au lieu de ש : « נס גדול היה פה ») — 2 sources à lire
+
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
 - Pourquoi on entend les pas du voisin du dessus (bruit d'impact)
