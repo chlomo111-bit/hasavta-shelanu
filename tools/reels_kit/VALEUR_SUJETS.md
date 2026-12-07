@@ -123,8 +123,11 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 03.12) Pourquoi les oreilles se bouchent au décollage/à l'atterrissage d'un avion (pression, trompe d'Eustache) — sujet vécu, 2 sources à lire, aucun conseil médical
 - (idée 03.12) Pourquoi une berceuse calme un bébé / pourquoi la musique calme (rythme, voix de la mère) — 2 sources à lire, aucun conseil médical
 - (idée abonné 02.12, סבתא מזל — prioritaire, prénom inconnu) בלינצ'קי : pourquoi les crêpes (blintzes) ? tradition/cuisine de grand-mère — 2 sources à lire
-- ANNONCÉ 06.12 → lun 07.12 : Pourquoi les oreilles se bouchent en avion (pression, trompe d'Eustache) — 2 sources à lire AVANT publication, aucun conseil médical ; sinon autre sujet et le dire
+- ✅ FAIT 07.12 — Pourquoi les oreilles se bouchent en avion (trompe d'Eustache, différence de pression ; avaler/bâiller l'ouvre) ; ANCIEN : ANNONCÉ 06.12 → lun 07.12 : Pourquoi les oreilles se bouchent en avion (pression, trompe d'Eustache) — 2 sources à lire AVANT publication, aucun conseil médical ; sinon autre sujet et le dire
 - (idée 06.12) Pourquoi on ne reconnaît pas sa propre voix au répondeur / pourquoi on parle plus fort avec des écouteurs sur les oreilles (effet Lombard) — sujet vécu, 2 sources à lire
 - (idée 06.12) Pourquoi un son semble plus proche la nuit / pourquoi on entend mieux de loin sur l'eau (vitesse du son, température, réflexion) — 2 sources à lire
+- ANNONCÉ 07.12 → mar 08.12 : Pourquoi y a-t-il de l'écho en montagne (réflexion du son, délai) — 2 sources à lire AVANT publication ; sinon autre sujet et le dire
+- (idée 07.12) Pourquoi on entend sa voix « plus grave » quand on se bouche les oreilles / se parle les oreilles fermées (conduction osseuse, effet d'occlusion) — sujet vécu, 2 sources à lire, aucun conseil médical
+- (idée 07.12) Pourquoi le tonnerre arrive après l'éclair (lumière vs son, compter les secondes) — sujet vécu, destinataire précis (« מי שמפחד מרעמים »), 2 sources à lire
 - (idée 07.12) Pourquoi le sevivon porte 4 lettres et pas les mêmes en Israël (« פ » au lieu de « ש » : « נס גדול היה פה ») — 2 sources à lire
 - (idée 07.12) Pourquoi on met un couvercle sur la casserole pour que l'eau bouille plus vite (chaleur retenue) — cuisine, 2 sources à lire
