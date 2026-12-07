@@ -24,3 +24,5 @@ Fait (reformulé) : l'histoire du flacon d'huile unique qui a duré huit jours v
 - Ne PAS dire : « sept siècles » (une seule source, blog), aucune date précise, aucune citation attribuée.
 - Texte de voix prêt (NON généré) : « למה מדליקים שמן בחנוכה? לפני יותר מאלפיים שנה מלך זר אסר את המסורת, והמכבים חזרו לבית המקדש. לפי המסורת, מצאו שם פך שמן אחד קטן, שהספיק ליום, והדליק שמונה ימים. והפתעה: ספר המכבים לא מזכיר שמן בכלל! הסיפור על הפך מופיע בתלמוד. ומי אצלכם מדליק ראשון? שלחו לסבתא שלכם. עוד יומיים לחנוכה! »
 - Test voix 02.12 : creative_generate_speech (estimate_only) avec YJOuplmxlZRZei0YyoPu → « voice_id does not resolve » ; liste hébreu féminine = Danit s0T0DT6EAPeX57MQpn3I, Dalit MEuFCMd6dNJqQaLoEa8r, Ronit MaM4vxmqWxP0xmLoyjXl (toutes « young »). Aucune ligne « VOIX FIXE » : en attente du choix de Shlomo.
+
+- VOIX FIXE (07.12.2026) : סבתא מזל = voice_id fm7VT7gKm1TyCOY6xMjf (eleven_v4), voix de grand-mère créée et sauvegardée ; remplace l ancienne voix YJOuplmxlZRZei0YyoPu introuvable.
