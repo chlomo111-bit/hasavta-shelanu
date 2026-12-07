@@ -121,3 +121,5 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - ANNONCÉ 06.12 → lun 07.12 : Pourquoi les oreilles se bouchent en avion (pression, trompe d'Eustache) — 2 sources à lire AVANT publication, aucun conseil médical ; sinon autre sujet et le dire
 - (idée 06.12) Pourquoi on ne reconnaît pas sa propre voix au répondeur / pourquoi on parle plus fort avec des écouteurs sur les oreilles (effet Lombard) — sujet vécu, 2 sources à lire
 - (idée 06.12) Pourquoi un son semble plus proche la nuit / pourquoi on entend mieux de loin sur l'eau (vitesse du son, température, réflexion) — 2 sources à lire
+- (idée 07.12) Pourquoi le sevivon porte 4 lettres et pas les mêmes en Israël (« פ » au lieu de « ש » : « נס גדול היה פה ») — 2 sources à lire
+- (idée 07.12) Pourquoi on met un couvercle sur la casserole pour que l'eau bouille plus vite (chaleur retenue) — cuisine, 2 sources à lire
