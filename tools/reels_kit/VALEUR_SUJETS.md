@@ -63,12 +63,14 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 01.12) Pourquoi le miel cristallise dans le pot (glucose/fructose, normal et non gâté ; chauffer doucement) — 2 sources à lire
 - (idée 02.12) Pourquoi les lucioles brillent (bioluminescence) — 2 sources à lire
 - (idée 02.12) Pourquoi les abeilles voient des couleurs que nous ne voyons pas (ultraviolet, fleurs) — 2 sources à lire
-- Pourquoi les oiseaux ne sont pas électrocutés sur un fil électrique — 2 sources à lire (sujet vécu) ← TEASER PUBLIC pour lundi 07.12
-- (idée 03.12) Pourquoi les oiseaux ne tombent pas de la branche quand ils dorment (tendons des pattes qui se verrouillent) — 2 sources à lire
+- ✅ Pourquoi les oiseaux ne sont pas électrocutés sur un fil électrique (publié 07.12)
+- Pourquoi les oiseaux ne tombent pas de la branche quand ils dorment (tendons des pattes qui se verrouillent) — 2 sources à lire ← TEASER PUBLIC pour mardi 08.12
 - (idée 01.12) Pourquoi les abeilles font leur ruche à 35 °C en hiver (grappe qui frissonne) — à vérifier, 2 sources
 
 - (idée 06.12) Pourquoi les abeilles dansent-elles dans le noir de la ruche / comment les autres « lisent » la danse — 2 sources à lire, nuancer
 - (idée 06.12) Pourquoi les chauves-souris dorment la tête en bas — 2 sources à lire
+- (idée 07.12) Pourquoi les abeilles ne se perdent pas par temps nuageux (polarisation de la lumière du ciel / repères) — 2 sources à lire, nuancer
+- (idée 07.12) Pourquoi le chant des oiseaux est plus fort à l'aube (« chœur de l'aube ») — 2 sources à lire, théories débattues
 
 ## 🚢 Bateau — mer, bateaux, océan
 - ✅ Pourquoi un bateau en acier flotte (publié 29.11)
