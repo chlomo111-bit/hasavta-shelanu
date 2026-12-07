@@ -94,9 +94,12 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - ✅ FAIT 03.12 — Pourquoi on ne peut pas arrêter un énorme bateau tout de suite (inertie, 15 longueurs)
 - (teaser public 03.12 → dim 06.12) Pourquoi un bateau laisse un sillage blanc derrière lui — 2 sources à lire
 - ✅ FAIT 06.12 — Pourquoi un bateau laisse un sillage blanc (bulles d'air de l'hélice et de la coque)
-- (teaser public 06.12 → lun 07.12) Pourquoi un énorme bateau ne peut pas tourner vite (rayon de giration, gouvernail, inertie) — 2 sources à lire
+- ✅ FAIT 07.12 — Pourquoi un énorme bateau ne peut pas tourner vite (cercle de giration ≤ 5 longueurs, 300 m → 1,5 km)
+- (teaser public 07.12 → mar 08.12) Pourquoi la mer paraît bleue — 2 sources à lire, nuancer (absorption du rouge, diffusion)
 - (idée 06.12) Pourquoi la mer paraît bleue (l'eau absorbe le rouge ; ciel/ fond) — 2 sources à lire, nuancer
 - (idée 06.12) Pourquoi les vagues arrivent en rangées régulières jusqu'à la plage (houle lointaine, vent) — 2 sources à lire
+- (idée 07.12) Pourquoi un bateau de pêche/voilier a une quille profonde et lourde (stabilité + dérive, 2 sources à lire, aucun chiffre non vérifié)
+- (idée 07.12) Pourquoi on dit « SOS » / « Mayday » en mer (origine des appels de détresse) — 2 sources à lire
 - (idée 03.12) Pourquoi la corne de brume d'un bateau a des signaux différents (1, 2, 3 coups) — 2 sources à lire
 
 ## 🎤 Noise — son, voix, musique
