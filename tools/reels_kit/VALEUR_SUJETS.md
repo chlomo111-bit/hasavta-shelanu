@@ -131,3 +131,5 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 07.12) Pourquoi le tonnerre arrive après l'éclair (lumière vs son, compter les secondes) — sujet vécu, destinataire précis (« מי שמפחד מרעמים »), 2 sources à lire
 - (idée 07.12) Pourquoi le sevivon porte 4 lettres et pas les mêmes en Israël (« פ » au lieu de « ש » : « נס גדול היה פה ») — 2 sources à lire
 - (idée 07.12) Pourquoi on met un couvercle sur la casserole pour que l'eau bouille plus vite (chaleur retenue) — cuisine, 2 sources à lire
+- (idée 08.12) Pourquoi la machine à laver/lave-vaisselle fait « toc » dans le mur au remplissage (vanne solénoïde rapide = même cause que le coup de bélier) — suite possible, 2 sources à lire
+- (idée 08.12) Pourquoi l'eau du robinet « crache » (bulles d'air dans les tuyaux au retour de l'eau après une coupure) — sujet vécu, 2 sources à lire
