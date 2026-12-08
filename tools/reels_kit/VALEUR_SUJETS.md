@@ -19,12 +19,14 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 02.12) Pourquoi le lait/la pâte « montent » quand on les fait chauffer (ébullition, mousse, ce qu'on voit sur la plaque) — 2 sources à lire
 - (idée 02.12) Pourquoi on met du sel dans l'eau des pâtes (point d'ébullition vs goût : la vraie raison) — 2 sources à lire
 
-- (idée d'abonnés 02.12, PRIORITAIRE — Ohad, Maya) Pourquoi le vendredi on mange couscous/mafroum/poisson : traditions du repas de shabbat (à vérifier, 2 sources ; sujet מזל)
+- (idée d'abonnés 02.12, PRIORITAIRE — Ohad, Maya) [08.12 : volet POISSON vérifié 2 sources dans FAITS_savta.md, prêt ; couscous non vérifié] Pourquoi le vendredi on mange couscous/mafroum/poisson : traditions du repas de shabbat (à vérifier, 2 sources ; sujet מזל)
 - למה סבתא תמיד אומרת « אל תשב על הרצפה הקרה » ? (פתגם מול מה שידוע באמת — 2 מקורות לפני פרסום)
 - למה בצק שמרים מתפיח ומתפח בחום ? (מה השמרים עושים — מוכר מהמטבח, 2 מקורות)
 
 - (idée 06.12) Pourquoi on allume les bougies de Hanouka de gauche à droite mais la nouvelle bougie se met à droite (ordre d'ajout et d'allumage) — 2 sources à lire
 - (idée 06.12) Pourquoi le sevivon a une lettre différente en Israël (פ au lieu de ש : « נס גדול היה פה ») — 2 sources à lire
+- (idée 08.12) Pourquoi on met une pincée de sel dans le café/le gâteau (goût amer, sucré ressenti) — 2 sources à lire
+- (idée 08.12) Pourquoi on allume deux bougies de Shabbat (shamor/zakhor, tradition) — 2 sources à lire
 
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)

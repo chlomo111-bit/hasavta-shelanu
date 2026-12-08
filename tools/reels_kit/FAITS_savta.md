@@ -26,3 +26,11 @@ Fait (reformulé) : l'histoire du flacon d'huile unique qui a duré huit jours v
 - Test voix 02.12 : creative_generate_speech (estimate_only) avec YJOuplmxlZRZei0YyoPu → « voice_id does not resolve » ; liste hébreu féminine = Danit s0T0DT6EAPeX57MQpn3I, Dalit MEuFCMd6dNJqQaLoEa8r, Ronit MaM4vxmqWxP0xmLoyjXl (toutes « young »). Aucune ligne « VOIX FIXE » : en attente du choix de Shlomo.
 
 - VOIX FIXE (07.12.2026) : סבתא מזל = voice_id fm7VT7gKm1TyCOY6xMjf (eleven_v4), voix de grand-mère créée et sauvegardée ; remplace l ancienne voix YJOuplmxlZRZei0YyoPu introuvable.
+
+## 08.12.2026 — Sujet prêt (idée d'abonnés Ohad/Maya, prioritaire) : למה אוכלים דג בשישי בערב ? (FAITS VÉRIFIÉS, reel NON publié le 08.12 : quota ElevenLabs épuisé)
+Fait (reformulé) : manger du poisson à Shabbat est un MINHAG/mitsva de plaisir (עונג שבת) ; il n'y a pas UNE raison mais de nombreuses explications traditionnelles. Surprise répétable : « דג » = 4+3 = 7 en guématria, comme le 7e jour ; autre explication : il n'a pas besoin d'abattage rituel. À présenter comme « לפי המסורת / יש הסברים », jamais comme fait historique unique.
+- Source 1 : Chabad.org, « Why Eat Fish on Shabbat » — 11 à 13 raisons, dont délice (Isaïe 58:13 ; poisson apprécié au temps du Talmud, Shabbat 118b), « דג = 7 » (Minhag Yisrael Torah), pas d'abattage, premier plat (créé en premier). https://www.chabad.org/library/article_cdo/aid/531483/jewish/Why-Eat-Fish-on-Shabbat.htm
+- Source 2 : OU (Rabbi Y. Ben-Shalom/ou.org) « Eating Fish On Shabbat » — « mitzva de manger du poisson à chaque repas de Shabbat » (Kitzur Shulchan Arukh 72:7 citant Magen Avraham 242:1) ; raisons : plaisir, pas d'abattage, protection de l'œil. https://www.ou.org/life/torah/mm_fish/
+- Couscous du vendredi : NON retenu (Culture Trip = tradition marocaine générale après la prière du vendredi, aucun lien juif ; une seule source) — à ne pas dire.
+- Ne PAS dire : aucune date, aucun chiffre sauf « דג = 7 », aucune affirmation « tous les juifs ».
+- Texte de voix prêt (NON généré) : « למה אוכלים דג בליל שבת? לפי המסורת, שבת צריכה להיות עונג, והדג היה מאכל מכובד כבר בזמן התלמוד. ויש עוד הסברים! למשל: המילה דג שווה שבע בגימטריה, כמו היום השביעי. ומה אצלכם על השולחן בשישי? שלחו לסבתא שלכם. מחר: למה בצק מתפיח? » (voix fm7VT7gKm1TyCOY6xMjf eleven_v4, ~330 caractères)
