@@ -139,3 +139,6 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 07.12) Pourquoi on met un couvercle sur la casserole pour que l'eau bouille plus vite (chaleur retenue) — cuisine, 2 sources à lire
 - (idée 08.12) Pourquoi la machine à laver/lave-vaisselle fait « toc » dans le mur au remplissage (vanne solénoïde rapide = même cause que le coup de bélier) — suite possible, 2 sources à lire
 - (idée 08.12) Pourquoi l'eau du robinet « crache » (bulles d'air dans les tuyaux au retour de l'eau après une coupure) — sujet vécu, 2 sources à lire
+- (idée 08.12) Pourquoi la voix d'un enregistrement de messagerie paraît « étrangère » mais celle d'un ami non (voix aérienne vs osseuse, déjà fait : angle différent = « pourquoi on reconnaît quelqu'un à sa voix au téléphone ») — 2 sources à lire
+- (idée 08.12) Pourquoi un chuchotement est plus fort à l'oreille dans une pièce silencieuse / pourquoi on baisse la voix pour que l'autre se rapproche (fréquences, bruit de fond) — sujet vécu, 2 sources à lire
+
