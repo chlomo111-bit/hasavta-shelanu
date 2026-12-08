@@ -64,12 +64,14 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 02.12) Pourquoi les lucioles brillent (bioluminescence) — 2 sources à lire
 - (idée 02.12) Pourquoi les abeilles voient des couleurs que nous ne voyons pas (ultraviolet, fleurs) — 2 sources à lire
 - ✅ Pourquoi les oiseaux ne sont pas électrocutés sur un fil électrique (publié 07.12)
-- Pourquoi les oiseaux ne tombent pas de la branche quand ils dorment (tendons des pattes qui se verrouillent) — 2 sources à lire ← TEASER PUBLIC pour mardi 08.12
+- Pourquoi les oiseaux ne tombent pas de la branche quand ils dorment (tendons des pattes qui se verrouillent) — ⚠ 08.12 : le « verrou » est CONTESTÉ (étourneaux endormis sans verrou, Galton 2012 ; ScienceABC + arXiv 2303.17057). Angle viable seulement en « mythe : on croyait que… » ; chercher une 2e source indépendante lue ← TEASER PUBLIC déjà annoncé le 07.12
 - (idée 01.12) Pourquoi les abeilles font leur ruche à 35 °C en hiver (grappe qui frissonne) — à vérifier, 2 sources
 
 - (idée 06.12) Pourquoi les abeilles dansent-elles dans le noir de la ruche / comment les autres « lisent » la danse — 2 sources à lire, nuancer
 - (idée 06.12) Pourquoi les chauves-souris dorment la tête en bas — 2 sources à lire
 - (idée 07.12) Pourquoi les abeilles ne se perdent pas par temps nuageux (polarisation de la lumière du ciel / repères) — 2 sources à lire, nuancer
+- (idée 08.12) Pourquoi les abeilles ne piquent presque jamais quand elles butinent (loin de la ruche, pas de défense du nid) — 2 sources à lire, nuancer, aucun conseil de sécurité médical
+- (idée 08.12) Pourquoi une abeille meurt après la piqûre et pas la guêpe (dard barbelé dans la peau épaisse) — 2 sources à lire
 - (idée 07.12) Pourquoi le chant des oiseaux est plus fort à l'aube (« chœur de l'aube ») — 2 sources à lire, théories débattues
 
 ## 🚢 Bateau — mer, bateaux, océan
