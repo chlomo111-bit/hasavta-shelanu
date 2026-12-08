@@ -105,6 +105,8 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 07.12) Pourquoi un bateau de pêche/voilier a une quille profonde et lourde (stabilité + dérive, 2 sources à lire, aucun chiffre non vérifié)
 - (idée 07.12) Pourquoi on dit « SOS » / « Mayday » en mer (origine des appels de détresse) — 2 sources à lire
 - (idée 03.12) Pourquoi la corne de brume d'un bateau a des signaux différents (1, 2, 3 coups) — 2 sources à lire
+- (idée 08.12) Pourquoi les marées montent et descendent deux fois par jour (Lune, gravité) — 2 sources à lire, nuancer
+- (idée 08.12) Pourquoi un bateau à voile peut avancer contre le vent (la voile comme aile, louvoyage) — 2 sources à lire
 
 ## 🎤 Noise — son, voix, musique
 - Pourquoi on déteste sa voix enregistrée
