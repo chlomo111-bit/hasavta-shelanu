@@ -45,10 +45,12 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 30.11) Pourquoi les immeubles ont un sas / porte coupe-feu dans l'escalier (fumée, tirage) — 2 sources à lire
 - (idée 02.12) Pourquoi le compteur d'eau / d'électricité de l'immeuble est au sous-sol ou au rez-de-chaussée (compteurs communs) — 2 sources à lire
 - (idée 02.12) Pourquoi les boîtes aux lettres sont toutes à l'entrée de l'immeuble (distribution du courrier) — 2 sources à lire
-- (idée 03.12) Pourquoi les tuyaux de l'immeuble « cognent » quand on ferme vite un robinet (coup de bélier) — 2 sources à lire
+- ✅ FAIT 09.12 — Pourquoi les tuyaux cognent quand on ferme vite un robinet (coup de bélier + chambre d'air qui se remplit d'eau)
 - (idée 03.12) Pourquoi l'eau du robinet du dernier étage coule plus faiblement le soir/été (pression, consommation de pointe) — 2 sources à lire, nuancer
 - (idée 06.12) Pourquoi les toits d'immeubles en Israël sont plats et pleins d'objets (citernes, capteurs, antennes, climatiseurs) — 2 sources à lire
 - (idée 06.12) Comment la porte d'entrée s'ouvre quand on appuie sur l'interphone (gâche électrique, le « זמזום » de la porte) — 2 sources à lire
+- (idée 09.12) Comment un détecteur de mouvement allume la lumière du couloir/parking sans toucher (infrarouge passif : détecte la chaleur du corps) — 2 sources à lire
+- (idée 09.12) Pourquoi on entend l'eau « couler dans le mur » quand le voisin tire la chasse (colonne de chute commune, bruit d'écoulement) — 2 sources à lire, ne rien chiffrer
 
 ## 🐝 Ruche — nature et abeilles (les 7 faits de FAITS_ruche.md sont déjà faits)
 - Comment les abeilles se parlent (danse) — si pas déjà fait
