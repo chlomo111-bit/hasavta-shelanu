@@ -19,15 +19,17 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 02.12) Pourquoi le lait/la pâte « montent » quand on les fait chauffer (ébullition, mousse, ce qu'on voit sur la plaque) — 2 sources à lire
 - (idée 02.12) Pourquoi on met du sel dans l'eau des pâtes (point d'ébullition vs goût : la vraie raison) — 2 sources à lire
 
-- (idée d'abonnés 02.12, PRIORITAIRE — Ohad, Maya) [08.12 : volet POISSON vérifié 2 sources dans FAITS_savta.md, prêt ; couscous non vérifié] Pourquoi le vendredi on mange couscous/mafroum/poisson : traditions du repas de shabbat (à vérifier, 2 sources ; sujet מזל)
+- ✅ FAIT 09.12 (volet poisson) — (idée d'abonnés 02.12, PRIORITAIRE — Ohad, Maya) [08.12 : volet POISSON vérifié 2 sources dans FAITS_savta.md, prêt ; couscous non vérifié] Pourquoi le vendredi on mange couscous/mafroum/poisson : traditions du repas de shabbat (à vérifier, 2 sources ; sujet מזל)
 - (confirmation 08.12 après-midi, Maya) elle précise sur le reel de סבתא : « סלמון וקוסקוס » pour le vendredi → couscous du vendredi à vérifier aussi (2 sources) pour compléter le volet poisson déjà prêt ; sujet prioritaire
 - למה סבתא תמיד אומרת « אל תשב על הרצפה הקרה » ? (פתגם מול מה שידוע באמת — 2 מקורות לפני פרסום)
-- למה בצק שמרים מתפיח ומתפח בחום ? (מה השמרים עושים — מוכר מהמטבח, 2 מקורות)
+- למה בצק שמרים מתפיח ומתפח בחום ? (מה השמרים עושים — מוכר מהמטבח) — ✔ 2 SOURCES LUES 09.12 (FAITS_savta.md) : PROCHAIN REEL jeu 10.12, teaser « מחר » déjà publié
 
 - (idée 06.12) Pourquoi on allume les bougies de Hanouka de gauche à droite mais la nouvelle bougie se met à droite (ordre d'ajout et d'allumage) — 2 sources à lire
 - (idée 06.12) Pourquoi le sevivon a une lettre différente en Israël (פ au lieu de ש : « נס גדול היה פה ») — 2 sources à lire
 - (idée 08.12) Pourquoi on met une pincée de sel dans le café/le gâteau (goût amer, sucré ressenti) — 2 sources à lire
 - (idée 08.12) Pourquoi on allume deux bougies de Shabbat (shamor/zakhor, tradition) — 2 sources à lire
+- (idée 09.12) Pourquoi la hala est tressée / pourquoi on couvre la hala sur la table de Shabbat (tradition, plusieurs explications) — 2 sources à lire
+- (idée 09.12) Pourquoi on fait « המוציא » avec du sel/deux pains entiers à Shabbat (לחם משנה : manne double) — 2 sources à lire
 
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
