@@ -112,6 +112,10 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 03.12) Pourquoi la corne de brume d'un bateau a des signaux différents (1, 2, 3 coups) — 2 sources à lire
 - (idée 08.12) Pourquoi les marées montent et descendent deux fois par jour (Lune, gravité) — 2 sources à lire, nuancer
 - (idée 08.12) Pourquoi un bateau à voile peut avancer contre le vent (la voile comme aile, louvoyage) — 2 sources à lire
+- ✅ FAIT 09.12 — Pourquoi la mer est bleue (l'eau absorbe le rouge ; pas le reflet du ciel)
+- (teaser public 09.12 → jeu 10.12) Comment un bateau à voile avance contre le vent — 2 sources à lire
+- (idée 09.12) Pourquoi un phare clignote au lieu de rester allumé (signature des feux, identification) — 2 sources à lire
+- (idée 09.12) Pourquoi la coque d'un bateau est peinte en rouge sous la ligne de flottaison (antifouling, coque propre) — 2 sources à lire
 
 ## 🎤 Noise — son, voix, musique
 - Pourquoi on déteste sa voix enregistrée
