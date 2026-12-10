@@ -33,7 +33,7 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
-- Pourquoi on entend les pas du voisin du dessus (bruit d'impact)
+- ✅ FAIT 10.12 — Pourquoi on entend les pas du voisin du dessus (bruit d'impact : vibration dans la structure ; un mur épais anti-bruit aérien ne l'arrête pas)
 - ✅ FAIT 30.11 — Comment un ascenseur ne tombe pas (câbles multiples, freins de sécurité, frein moteur fermé par défaut)
 - Pourquoi le climatiseur goutte (condensation)
 - ✅ FAIT 01.12 — Pourquoi certains immeubles n'ont pas d'étage 13
@@ -52,6 +52,8 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 06.12) Pourquoi les toits d'immeubles en Israël sont plats et pleins d'objets (citernes, capteurs, antennes, climatiseurs) — 2 sources à lire
 - (idée 06.12) Comment la porte d'entrée s'ouvre quand on appuie sur l'interphone (gâche électrique, le « זמזום » de la porte) — 2 sources à lire
 - (idée 09.12) Comment un détecteur de mouvement allume la lumière du couloir/parking sans toucher (infrarouge passif : détecte la chaleur du corps) — 2 sources à lire
+- (idée 10.12) Pourquoi la porte coupe-feu / la porte de l'immeuble se ferme toute seule lentement (ferme-porte hydraulique, huile) — 2 sources à lire
+- (idée 10.12) Pourquoi on entend la voix du voisin à travers un mur mince mais pas ses pas à travers le mur (bruit aérien vs bruit d'impact, suite directe du reel 10.12) — 2 sources à lire
 - (idée 09.12) Pourquoi on entend l'eau « couler dans le mur » quand le voisin tire la chasse (colonne de chute commune, bruit d'écoulement) — 2 sources à lire, ne rien chiffrer
 
 ## 🐝 Ruche — nature et abeilles (les 7 faits de FAITS_ruche.md sont déjà faits)
