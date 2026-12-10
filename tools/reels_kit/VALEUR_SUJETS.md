@@ -118,6 +118,7 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 08.12) Pourquoi un bateau à voile peut avancer contre le vent (la voile comme aile, louvoyage) — 2 sources à lire
 - ✅ FAIT 09.12 — Pourquoi la mer est bleue (l'eau absorbe le rouge ; pas le reflet du ciel)
 - ✅ FAIT 10.12 — Comment un voilier avance contre le vent (voile = aile, quille, zigzag)
+- (SUJET PRIORITAIRE — question d'un abonné, 10.12, sous le reel « ים כחול ») Pourquoi l'eau près de la côte est turquoise (eau peu profonde + fond de sable clair ? la personne demande lequel des deux) — 2 sources à lire, aucun chiffre non vérifié ; réponse promise en commentaire (« נבדוק ונחזור עם תשובה מסודרת »)
 - (teaser public 10.12 → dim 13.12) Pourquoi la mer est salée — 2 sources à lire
 - (idée 10.12) Pourquoi on voit d'abord le haut du mât d'un bateau qui approche (courbure de la Terre, horizon) — 2 sources à lire, aucun chiffre non vérifié
 - (idée 10.12) Pourquoi une ancre « accroche » le fond (poids, angle de la chaîne, fond) — 2 sources à lire
