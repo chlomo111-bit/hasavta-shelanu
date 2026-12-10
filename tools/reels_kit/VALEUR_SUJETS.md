@@ -117,7 +117,10 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 08.12) Pourquoi les marées montent et descendent deux fois par jour (Lune, gravité) — 2 sources à lire, nuancer
 - (idée 08.12) Pourquoi un bateau à voile peut avancer contre le vent (la voile comme aile, louvoyage) — 2 sources à lire
 - ✅ FAIT 09.12 — Pourquoi la mer est bleue (l'eau absorbe le rouge ; pas le reflet du ciel)
-- (teaser public 09.12 → jeu 10.12) Comment un bateau à voile avance contre le vent — 2 sources à lire
+- ✅ FAIT 10.12 — Comment un voilier avance contre le vent (voile = aile, quille, zigzag)
+- (teaser public 10.12 → dim 13.12) Pourquoi la mer est salée — 2 sources à lire
+- (idée 10.12) Pourquoi on voit d'abord le haut du mât d'un bateau qui approche (courbure de la Terre, horizon) — 2 sources à lire, aucun chiffre non vérifié
+- (idée 10.12) Pourquoi une ancre « accroche » le fond (poids, angle de la chaîne, fond) — 2 sources à lire
 - (idée 09.12) Pourquoi un phare clignote au lieu de rester allumé (signature des feux, identification) — 2 sources à lire
 - (idée 09.12) Pourquoi la coque d'un bateau est peinte en rouge sous la ligne de flottaison (antifouling, coque propre) — 2 sources à lire
 
