@@ -37,9 +37,11 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
 - ✅ FAIT 10.12 — Pourquoi on entend les pas du voisin du dessus (bruit d'impact : vibration dans la structure ; un mur épais anti-bruit aérien ne l'arrête pas)
 - ✅ FAIT 30.11 — Comment un ascenseur ne tombe pas (câbles multiples, freins de sécurité, frein moteur fermé par défaut)
-- Pourquoi le climatiseur goutte (condensation)
+- ✅ FAIT 13.12 — Pourquoi le climatiseur goutte (condensation de l'humidité de l'air de la pièce sur le serpentin froid ; goutter dehors = normal)
 - ✅ FAIT 01.12 — Pourquoi certains immeubles n'ont pas d'étage 13
 - Que se passe-t-il si tout l'immeuble tire la chasse en même temps
+- (idée 13.12) Pourquoi le Wi-Fi ralentit le soir dans un immeuble (des dizaines de routeurs de voisins sur les mêmes canaux, interférences) — 2 sources à lire, aucun chiffre
+- (idée 13.12) Pourquoi l'ascenseur s'arrête parfois à des étages que personne n'a appelés / pourquoi il « choisit » quel appel servir en premier (algorithme de groupage des ascenseurs) — 2 sources à lire
 - Pourquoi la porte de l'immeuble claque (ferme-porte)
 - ✅ FAIT 06.12 — Comment un chauffe-eau solaire (דוד שמש) chauffe l'eau et la fait circuler sans pompe (thermosiphon) + loi israélienne pour les bâtiments neufs
 - (idée 29.11) Pourquoi les gratte-ciel bougent dans le vent et comment on les stabilise (amortisseur à masse accordée) — 2 sources à lire
