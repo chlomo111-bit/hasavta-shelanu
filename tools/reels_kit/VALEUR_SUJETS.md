@@ -5,9 +5,9 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - Pourquoi on brise un verre au mariage (plusieurs explications, les présenter comme telles)
 - Pourquoi la soupe fait du bien quand il fait froid (sans conseil médical : seulement chaleur/ressenti)
 - Pourquoi la pâte à pain gonfle (levure, gaz)
-- Pourquoi on pleure en coupant l'oignon
+- ✅ FAIT 13.12 — Pourquoi on pleure en coupant l'oignon (2 sources lues : LoC + RSC, FAITS_savta.md)
 - Pourquoi on dit « בשעה טובה » / « מזל טוב »
-- Pourquoi le citron empêche la pomme de noircir
+- PROCHAIN REEL lun 14.12 (teaser « מחר » publié le 13.12 ; 2 sources lues le 13.12, FAITS_savta.md) : Pourquoi le citron empêche la pomme de noircir → titre « למה תפוח חתוך משחיר ? » ; dire « le citron ralentit », jamais un mécanisme unique (sources divergentes : acidité vs vitamine C)
 - Pourquoi les latkes/sufganiyot sont frits à Hanouka (huile)
 - Hanouka : épisodes 4–8 de HANOUKA.md (29.11 → 03.12) — ✅ FAIT 29.11 ép.4 « למה קוראים להם מכבים ? »
 - (idée 29.11) Pourquoi la hanoukia a 9 branches alors que la menorah du Temple en avait 7 (à vérifier, 2 sources)
@@ -32,6 +32,8 @@ Règle : 1 sujet = 1 reel. Ajouter 2 nouvelles idées par séance. Cocher (publi
 - (idée 08.12) Pourquoi on allume deux bougies de Shabbat (shamor/zakhor, tradition) — 2 sources à lire
 - (idée 09.12) Pourquoi la hala est tressée / pourquoi on couvre la hala sur la table de Shabbat (tradition, plusieurs explications) — 2 sources à lire
 - (idée 09.12) Pourquoi on fait « המוציא » avec du sel/deux pains entiers à Shabbat (לחם משנה : manne double) — 2 sources à lire
+- (idée 13.12) Pourquoi une casserole avec couvercle bout plus vite (chaleur et vapeur retenues ; ce que disent la physique/cuisine, sans chiffre) — 2 sources à lire
+- (idée 13.12) Pourquoi le pain rassis redevient mou au four/vapeur (l'amidon qui durcit au refroidissement, rétrogradation) — 2 sources à lire
 
 ## 🏢 השכנים — secrets des immeubles
 - ✅ FAIT 29.11 — Comment l'eau arrive au 17e étage (pompes, réservoir sur le toit)
